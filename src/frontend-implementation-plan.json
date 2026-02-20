@@ -1,0 +1,23 @@
+{
+  "kind": "implementation_plan",
+  "version": "1.0",
+  "title": "Replace shoulder specialization icon with custom shoulder symbol",
+  "requirements": [
+    {
+      "id": "REQ-30",
+      "summary": "Replace the shoulder specialization SVG icon with a custom shoulder symbol illustration matching the medical theme",
+      "acceptanceCriteria": [
+        "The shoulder specialization card displays a distinct shoulder symbol icon",
+        "The new icon maintains consistent size and styling with other specialization icons",
+        "The icon clearly represents shoulder anatomy or shoulder surgery in a professional medical style"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/Specializations.tsx",
+          "operation": "modify",
+          "description": "Replace the inline SVG icon for the shoulder specialization (fourth card in the grid) with an img element that references the generated shoulder icon at frontend/public/assets/generated/shoulder-icon.dim_64x64.png. Maintain consistent sizing (w-16 h-16) and styling with other specialization icons to ensure visual harmony across all cards."
+        }
+      ]
+    }
+  ]
+}

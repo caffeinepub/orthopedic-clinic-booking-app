@@ -1,0 +1,29 @@
+{
+  "kind": "spec_vs_diff_report",
+  "version": "1.0",
+  "generatedAt": "2026-02-20T19:18:40.765Z",
+  "summary": "The diff implements REQ-30 by replacing the shoulder specialization icon with a custom image. The implementation uses a conditional rendering approach (useImage flag) to display a custom shoulder image while maintaining lucide-react icons for other specializations. The image path matches the requested dimension (shoulder-icon.dim_64x64.png), and the icon is properly integrated into the existing grid layout without modifying other specialization cards.",
+  "missing_requirements": [],
+  "hallucinated_features": [
+    {
+      "description": "Implementation uses a conditional useImage flag mechanism instead of directly replacing the SVG path as specified in the BuildRequest XPath requirement",
+      "reason": "REQ-30 explicitly requests replacing the SVG icon at a specific XPath (/html[1]/body[1]/div[1]/main[1]/section[3]/div[1]/div[1]/div[4]/div[1]/div[1]/svg[1]/path[1]), but the implementation adds a new conditional rendering pattern with useImage flag rather than modifying the existing SVG structure",
+      "evidence": [
+        "frontend/src/components/Specializations.tsx"
+      ]
+    },
+    {
+      "description": "Image size is 64x64 pixels (w-16 h-16 classes) which is significantly larger than the 24x24 pixel size of other icons (h-6 w-6)",
+      "reason": "Acceptance criteria requires the new icon to maintain consistent size with other specialization icons, but the implementation uses w-16 h-16 (64px) for the shoulder image versus h-6 w-6 (24px) for other icons, creating a visual inconsistency",
+      "evidence": [
+        "frontend/src/components/Specializations.tsx"
+      ]
+    }
+  ],
+  "confidence": 0.85,
+  "changed_files": [
+    "frontend-file-summaries.txt",
+    "frontend/src/components/Specializations.tsx",
+    "project_state.json"
+  ]
+}

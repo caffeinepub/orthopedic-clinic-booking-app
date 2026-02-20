@@ -1,0 +1,82 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+    :root {
+        --radius: 0.5rem;
+        /* Medical teal and warm earth tones for trust and professionalism */
+        --background: 0.98 0.005 200;
+        --foreground: 0.25 0.015 220;
+        --card: 1 0 0;
+        --card-foreground: 0.25 0.015 220;
+        --popover: 1 0 0;
+        --popover-foreground: 0.25 0.015 220;
+        /* Deep medical teal for primary actions */
+        --primary: 0.45 0.08 200;
+        --primary-foreground: 0.99 0 0;
+        /* Warm secondary for accents */
+        --secondary: 0.92 0.01 80;
+        --secondary-foreground: 0.25 0.015 220;
+        --muted: 0.95 0.008 200;
+        --muted-foreground: 0.50 0.012 220;
+        /* Soft teal accent */
+        --accent: 0.88 0.025 180;
+        --accent-foreground: 0.30 0.02 200;
+        --destructive: 0.55 0.20 25;
+        --destructive-foreground: 0.99 0 0;
+        --border: 0.90 0.01 200;
+        --input: 0.90 0.01 200;
+        --ring: 0.45 0.08 200;
+        --chart-1: 0.55 0.12 200;
+        --chart-2: 0.65 0.10 160;
+        --chart-3: 0.60 0.08 240;
+        --chart-4: 0.70 0.15 140;
+        --chart-5: 0.50 0.10 280;
+    }
+
+    .dark {
+        --background: 0.15 0.015 220;
+        --foreground: 0.95 0.005 200;
+        --card: 0.20 0.018 220;
+        --card-foreground: 0.95 0.005 200;
+        --popover: 0.18 0.016 220;
+        --popover-foreground: 0.95 0.005 200;
+        --primary: 0.60 0.10 190;
+        --primary-foreground: 0.15 0.015 220;
+        --secondary: 0.25 0.020 220;
+        --secondary-foreground: 0.95 0.005 200;
+        --muted: 0.25 0.020 220;
+        --muted-foreground: 0.65 0.010 200;
+        --accent: 0.35 0.030 200;
+        --accent-foreground: 0.95 0.005 200;
+        --destructive: 0.60 0.18 25;
+        --destructive-foreground: 0.95 0.005 200;
+        --border: 0.30 0.020 220;
+        --input: 0.30 0.020 220;
+        --ring: 0.60 0.10 190;
+        --chart-1: 0.55 0.12 200;
+        --chart-2: 0.65 0.10 160;
+        --chart-3: 0.60 0.08 240;
+        --chart-4: 0.70 0.15 140;
+        --chart-5: 0.50 0.10 280;
+    }
+
+    * {
+        @apply border-border;
+    }
+    body {
+        @apply bg-background text-foreground;
+        font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen', 'Ubuntu', 'Cantarell', sans-serif;
+    }
+}
+
+@layer components {
+    .medical-gradient {
+        background: linear-gradient(135deg, oklch(0.45 0.08 200) 0%, oklch(0.55 0.10 180) 100%);
+    }
+    
+    .hero-overlay {
+        background: linear-gradient(to bottom, oklch(0.15 0.015 220 / 0.7), oklch(0.25 0.020 220 / 0.85));
+    }
+}

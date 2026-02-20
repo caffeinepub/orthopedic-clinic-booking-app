@@ -1,0 +1,334 @@
+{
+  "schemaVersion": "1.0.0",
+  "projectStateVersion": 15,
+  "summary": "Orthopedic clinic appointment booking system for a joint replacement surgeon specializing in minimally invasive procedures, robotic surgery, and arthroscopic surgeries",
+  "architectural_notes": [
+    "Healthcare appointment booking application",
+    "Requires both web and mobile app platforms",
+    "Target audience: patients seeking orthopedic consultation and joint replacement surgery",
+    "Admin authentication system required for content management",
+    "Content management interface for updating clinic information",
+    "Educational content publishing system"
+  ],
+  "known_issues": [
+    "Admin panel not displaying after login despite successful authentication",
+    "Clinic name and tagline proportions/layout distorted",
+    "Educational content creation interface for videos not visible in admin panel"
+  ],
+  "isFixRequest": true,
+  "imageRequirements": "## Required Images\n- Medical shoulder joint icon illustration showing anatomical accuracy suitable for orthopedic clinic specialization card (shoulder-icon.dim_64x64.png)",
+  "existing_features": [
+    {
+      "id": "feature-create-a-doctor-profile-section-displaying-credentials-mbbs-ms-orthopedics-fnb-arthroplasty-national-board-certified-joint-replacement-surgeon",
+      "title": "Create a doctor profile section displaying credentials: MBBS, MS Orthopedics, FNB Arthroplasty, National board certified joint replacement surgeon",
+      "reqIds": [
+        "REQ-1"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-display-list-of-specializations-minimally-invasive-hip-and-knee-replacement-robotic-joint-replacement-partial-knee-replacement-shoulder-and-elbow-replacement-revision-hip-and-knee-surgeries-arthroscopic-knee-and-shoulder-surgeries",
+      "title": "Display list of specializations: Minimally invasive hip and knee replacement, Robotic joint replacement, Partial knee replacement, Shoulder and elbow replacement, Revision hip and knee surgeries, Arthroscopic knee and shoulder surgeries",
+      "reqIds": [
+        "REQ-2"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-implement-appointment-booking-system-allowing-patients-to-select-date-and-time-slots-for-clinic-visits",
+      "title": "Implement appointment booking system allowing patients to select date and time slots for clinic visits",
+      "reqIds": [
+        "REQ-3"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-display-clinic-contact-phone-number-9878220893",
+      "title": "Display clinic contact phone number: 9878220893",
+      "reqIds": [
+        "REQ-5"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-design-a-professional-medical-themed-interface-with-a-creative-visual-style-that-conveys-trust-expertise-and-modern-healthcare-using-a-cohesive-color-palette-typography-and-layout-distinct-from-generic-blue-and-purple-schemes",
+      "title": "Design a professional medical-themed interface with a creative visual style that conveys trust, expertise, and modern healthcare, using a cohesive color palette, typography, and layout distinct from generic blue and purple schemes",
+      "reqIds": [
+        "REQ-6"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-update-the-clinic-name-throughout-the-application-to-display-dr-singla-s-joint-restoration-centre-in-the-header-and-footer",
+      "title": "Update the clinic name throughout the application to display 'Dr. Singla's Joint Restoration Centre' in the header and footer",
+      "reqIds": [
+        "REQ-7"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-add-the-tagline-precision-surgery-faster-recovery-prominently-in-the-hero-section-or-header-area",
+      "title": "Add the tagline 'Precision Surgery. Faster Recovery.' prominently in the hero section or header area",
+      "reqIds": [
+        "REQ-8"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-update-the-contact-information-section-to-include-the-email-address-singlarahul407-gmail-com-with-appropriate-icon-and-styling",
+      "title": "Update the contact information section to include the email address singlarahul407@gmail.com with appropriate icon and styling",
+      "reqIds": [
+        "REQ-9"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-add-instagram-social-link-to-https-www-instagram-com-dr-rahul-singla-407-igsh-bdr5ywnvnnnmazqz-in-the-footer-or-contact-section-with-instagram-icon",
+      "title": "Add Instagram social link to https://www.instagram.com/dr.rahul.singla.407?igsh=bDR5YWNvNnNmazQz in the footer or contact section with Instagram icon",
+      "reqIds": [
+        "REQ-10"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-update-the-phone-number-displayed-in-the-header-navigation-at-xpath-html-1-body-1-div-1-div-1-header-1-div-1-div-1-a-1-to-show-919878220893-instead-of-the-current-9878220893",
+      "title": "Update the phone number displayed in the header navigation at XPath /html[1]/body[1]/div[1]/div[1]/header[1]/div[1]/div[1]/a[1] to show '+919878220893' instead of the current '9878220893'",
+      "reqIds": [
+        "REQ-11"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-implement-admin-authentication-system-using-internet-identity-that-restricts-access-to-content-management-features",
+      "title": "Implement admin authentication system using Internet Identity that restricts access to content management features",
+      "reqIds": [
+        "REQ-12"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-create-admin-dashboard-interface-accessible-only-after-internet-identity-login-with-navigation-to-manage-educational-content",
+      "title": "Create admin dashboard interface accessible only after Internet Identity login with navigation to manage educational content",
+      "reqIds": [
+        "REQ-15"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-build-admin-content-editor-interface-with-form-fields-for-title-content-body-category-selection-and-publish-status-toggle-to-create-and-edit-educational-articles",
+      "title": "Build admin content editor interface with form fields for title, content body, category selection, and publish status toggle to create and edit educational articles",
+      "reqIds": [
+        "REQ-16"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-create-admin-content-list-view-displaying-all-educational-articles-with-options-to-edit-delete-and-toggle-publish-status-for-each-article",
+      "title": "Create admin content list view displaying all educational articles with options to edit, delete, and toggle publish status for each article",
+      "reqIds": [
+        "REQ-17"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-create-public-facing-educational-content-section-displaying-published-articles-in-a-grid-or-list-layout-with-title-excerpt-and-category",
+      "title": "Create public-facing educational content section displaying published articles in a grid or list layout with title, excerpt, and category",
+      "reqIds": [
+        "REQ-18"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-create-individual-article-detail-view-showing-full-content-including-title-body-author-publish-date-and-category",
+      "title": "Create individual article detail view showing full content including title, body, author, publish date, and category",
+      "reqIds": [
+        "REQ-19"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-fix-the-admin-panel-so-it-displays-after-successful-internet-identity-login-the-user-reports-that-authentication-shows-logged-in-status-but-the-admin-dashboard-interface-is-not-visible",
+      "title": "Fix the admin panel so it displays after successful Internet Identity login. The user reports that authentication shows 'logged in' status but the admin dashboard interface is not visible.",
+      "reqIds": [
+        "REQ-20"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-restore-the-correct-proportions-and-layout-for-the-clinic-name-dr-singla-s-joint-restoration-centre-and-the-tagline-precision-surgery-faster-recovery-in-the-header-and-hero-section-the-user-reports-that-these-elements-have-become-distorted",
+      "title": "Restore the correct proportions and layout for the clinic name 'Dr. Singla's Joint Restoration Centre' and the tagline 'Precision Surgery. Faster Recovery.' in the header and hero section. The user reports that these elements have become distorted.",
+      "reqIds": [
+        "REQ-22"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-create-a-videoeditor-component-in-frontend-src-components-videoeditor-tsx-with-form-fields-for-title-description-youtube-url-and-category-selection-following-the-same-pattern-and-styling-as-articleeditor",
+      "title": "Create a VideoEditor component in frontend/src/components/VideoEditor.tsx with form fields for title, description, YouTube URL, and category selection, following the same pattern and styling as ArticleEditor",
+      "reqIds": [
+        "REQ-25"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-create-a-videolist-component-in-frontend-src-components-videolist-tsx-displaying-all-videos-in-a-table-with-columns-for-title-category-publish-status-and-action-buttons-edit-delete-publish-unpublish-matching-the-articlelist-component-structure",
+      "title": "Create a VideoList component in frontend/src/components/VideoList.tsx displaying all videos in a table with columns for title, category, publish status, and action buttons (edit, delete, publish/unpublish), matching the ArticleList component structure",
+      "reqIds": [
+        "REQ-26"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-add-a-videos-navigation-option-to-the-admindashboard-component-alongside-the-existing-articles-option-enabling-navigation-to-the-videolist-and-videoeditor-views",
+      "title": "Add a 'Videos' navigation option to the AdminDashboard component alongside the existing 'Articles' option, enabling navigation to the VideoList and VideoEditor views",
+      "reqIds": [
+        "REQ-27"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-create-react-query-hooks-in-frontend-src-hooks-usevideos-ts-for-video-crud-operations-including-usevideos-usecreatevideo-useupdatevideo-usedeletevideo-and-usepublishvideo-with-automatic-cache-invalidation",
+      "title": "Create React Query hooks in frontend/src/hooks/useVideos.ts for video CRUD operations including useVideos, useCreateVideo, useUpdateVideo, useDeleteVideo, and usePublishVideo with automatic cache invalidation",
+      "reqIds": [
+        "REQ-28"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-display-published-educational-videos-in-the-public-facing-educationalcontent-section-alongside-articles-rendering-embedded-youtube-players-in-a-grid-layout-with-video-titles-and-descriptions",
+      "title": "Display published educational videos in the public-facing EducationalContent section alongside articles, rendering embedded YouTube players in a grid layout with video titles and descriptions",
+      "reqIds": [
+        "REQ-29"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-replace-the-svg-icon-for-the-shoulder-specialization-card-xpath-html-1-body-1-div-1-main-1-section-3-div-1-div-1-div-4-div-1-div-1-svg-1-path-1-with-a-custom-shoulder-symbol-illustration-that-matches-the-medical-theme-and-visual-style-of-other-specialization-icons",
+      "title": "Replace the SVG icon for the shoulder specialization card (XPath: /html[1]/body[1]/div[1]/main[1]/section[3]/div[1]/div[1]/div[4]/div[1]/div[1]/svg[1]/path[1]) with a custom shoulder symbol illustration that matches the medical theme and visual style of other specialization icons",
+      "reqIds": [
+        "REQ-30"
+      ],
+      "version": 1
+    }
+  ],
+  "new_feature_requests": [
+    {
+      "id": "AR-1",
+      "summary": "Doctor profile page displaying qualifications (MBBS, MS Orthopedics, FNB Arthroplasty) and specializations",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-2",
+      "summary": "Appointment booking system for clinic visits",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-3",
+      "summary": "Contact information display (phone: 9878220893)",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-4",
+      "summary": "Responsive website and mobile app versions",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-8",
+      "summary": "Create backend data model to store appointment bookings with patient name, contact information, selected date, time slot, and booking status",
+      "reqIds": [
+        "REQ-4"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "AR-9",
+      "summary": "Display clinic name: Dr. Singla's Joint Restoration Centre",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-10",
+      "summary": "Display tagline: Precision Surgery. Faster Recovery.",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-11",
+      "summary": "Display email contact: singlarahul407@gmail.com",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-12",
+      "summary": "Add Instagram link: https://www.instagram.com/dr.rahul.singla.407?igsh=bDR5YWNvNnNmazQz",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-13",
+      "summary": "Admin login section for managing app content",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-14",
+      "summary": "Content management system to directly alter details in app",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-15",
+      "summary": "Educational content section for health information and articles",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-17",
+      "summary": "Create backend data model to store educational content articles with fields for title, content body, publish date, author, category, and published status",
+      "reqIds": [
+        "REQ-13"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "AR-18",
+      "summary": "Implement backend functions for admin users to create, update, delete, and publish educational content articles",
+      "reqIds": [
+        "REQ-14"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "AR-20",
+      "summary": "Enable the educational content creation interface so admin users can add educational videos and articles through the admin panel.",
+      "reqIds": [
+        "REQ-21"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "AR-21",
+      "summary": "Create a backend Video data model with fields for videoId (Text), title (Text), description (Text), youtubeUrl (Text), category (Text), author (Text), publishDate (Int), and isPublished (Bool)",
+      "reqIds": [
+        "REQ-23"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "AR-22",
+      "summary": "Implement backend CRUD functions for videos: createVideo, updateVideo, deleteVideo, publishVideo, unpublishVideo, getVideo, getPublishedVideos, and getAllVideos with admin authorization checks matching the article pattern",
+      "reqIds": [
+        "REQ-24"
+      ],
+      "status": "pending"
+    }
+  ],
+  "gameProjectType": "none",
+  "projectName": "Orthopedic Clinic Booking App",
+  "clarification_mode": "instant",
+  "clarification_rounds": 0
+}

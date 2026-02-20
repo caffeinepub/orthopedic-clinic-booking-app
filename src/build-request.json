@@ -1,0 +1,40 @@
+{
+  "kind": "build_request",
+  "title": "Replace shoulder specialization icon with custom shoulder symbol",
+  "priority": "normal",
+  "requirements": [
+    {
+      "id": "REQ-30",
+      "text": "Replace the SVG icon for the shoulder specialization card (XPath: /html[1]/body[1]/div[1]/main[1]/section[3]/div[1]/div[1]/div[4]/div[1]/div[1]/svg[1]/path[1]) with a custom shoulder symbol illustration that matches the medical theme and visual style of other specialization icons",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-latest"
+        ],
+        "quotes": [
+          "Symbol of shoulder"
+        ]
+      },
+      "acceptanceCriteria": [
+        "The shoulder specialization card displays a distinct shoulder symbol icon",
+        "The new icon maintains consistent size and styling with other specialization icons",
+        "The icon clearly represents shoulder anatomy or shoulder surgery in a professional medical style"
+      ]
+    }
+  ],
+  "constraints": [
+    "Do not modify icons for other specialization cards",
+    "Maintain the existing grid layout and card structure in the Specializations component"
+  ],
+  "nonGoals": [
+    "Changing the text or description of the shoulder specialization",
+    "Modifying the overall specializations section layout",
+    "Updating other orthopedic specialization icons"
+  ],
+  "imageRequirements": {
+    "required": [
+      "Medical shoulder joint icon illustration showing anatomical accuracy suitable for orthopedic clinic specialization card (shoulder-icon.dim_64x64.png)"
+    ],
+    "edits": []
+  }
+}
